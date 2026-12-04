@@ -2,7 +2,7 @@
 
 A silly, all-ages HTML5 browser game. You are a pigeon in a busy park: steal hats, bomb statues, and dodge the uncle's broom, the auntie's flying slippers and one very angry goat.
 
-**Play online:** https://YOUR-USERNAME.github.io/panic-pigeon-demo/
+**Play online:** https://alphazolo12200-tech.github.io/panic-pigeon-demo/
 
 ## What's in the demo
 - **Level 1 - Park Stroll:** learn the basics. Steal hats and splat the crowd.
